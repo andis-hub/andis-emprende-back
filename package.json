@@ -5,6 +5,9 @@
   "author": "Andis <andisdarielpenafernandez9@gmial.com>",
   "license": "MIT",
   "private": false,
+  "scripts": {
+    "dev": "nodemon index.js"
+  },
   "devDependencies": {
     "nodemon": "^3.1.14"
   }
