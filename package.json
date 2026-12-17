@@ -1,0 +1,11 @@
+{
+  "name": "andis-full-stack",
+  "version": "1.0.0",
+  "main": "index.js",
+  "author": "Andis <andisdarielpenafernandez9@gmial.com>",
+  "license": "MIT",
+  "private": false,
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
