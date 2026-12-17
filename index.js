@@ -13,5 +13,5 @@ const server = http.createServer(requestController)
 const PORT = process.env.PORT
 
 server.listen(PORT, function () {
-    console.log("Aplicación Corriendo en el puerto: " + PORT)
+    console.log("Aplicación corriendo en el puerto: " + PORT)
 })
